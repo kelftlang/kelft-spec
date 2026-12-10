@@ -31,10 +31,9 @@ features:
     link: /compiler
 ---
 
-Kelft is under active development as a general-purpose language and
-software-development system. The authoring workflow and optional targets described
-here are distinct from the commands and components included in a particular
-native alpha. See [compiler versions and availability](compiler.md#versions-and-availability).
+The published alpha.3 compiler includes Intent authoring on Windows x64 and Linux
+x86-64. Start with the [installed requirement reviewer](getting-started.md#try-intent-authoring)
+or check [compiler versions and availability](compiler.md#versions-and-availability).
 
 ## A first program
 

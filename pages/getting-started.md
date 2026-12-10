@@ -38,6 +38,15 @@ already exist. `build` creates an executable; `run` compiles and executes throug
 the platform boundary. Follow the public installation guide for host requirements
 and command exit codes.
 
+## Try Intent authoring
+
+On Windows x64 or Linux x86-64, the alpha.3 archive includes
+`examples/requirement-reviewer`. Run `kelft capabilities --json` to confirm
+`synth` is available. Copy the example to a writable directory and follow the
+[installed authoring guide](https://github.com/kelftlang/kelft/blob/main/INSTALL.md#installed-intent-authoring)
+to configure your provider, inspect the proposed changes, and accept the review hash.
+The accepted reviewer builds and runs with the provider offline.
+
 ## Choose your next step
 
 Read [Core](dev/language.md) for executable source or [Intent](dev/intent-v0.2.md)

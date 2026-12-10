@@ -1,9 +1,9 @@
 {
   "schema": "kelft.compiler-source/1",
   "repository": "https://github.com/kelftlang/kelft",
-  "revision": "f567c21684362db37e0aa0a68e71e7614502c45a",
+  "revision": "771cb60b0454610249fe472c60f4ffdfe79bee28",
   "status": "pinned",
-  "compilerVersion": "0.1.0-alpha.2",
+  "compilerVersion": "0.1.0-alpha.3",
   "coreVersion": "0.1",
   "intentVersion": "0.2",
   "specificationVersion": "0.2.0",
@@ -17,8 +17,8 @@
     {
       "source": "docs/install.md",
       "path": "compiler-inputs/docs/install.md",
-      "sha256": "sha256:9f92db51a9da6cefeb8a2d3fc1d315000bca7051c7f6a1c5486bc67c4209e183",
-      "bytes": 2450
+      "sha256": "sha256:f840405e00add72dcfd6bc022a1a21a39bf6bc71b50ddf9639193913c103b0d4",
+      "bytes": 2739
     },
     {
       "source": "docs/licensing.md",
@@ -41,7 +41,7 @@
     {
       "source": "release.json",
       "path": "compiler-inputs/release.json",
-      "sha256": "sha256:4ea1da80b164f0ee73ca01c5863557eafb69d86a6d5a3c62376db60a660c6346",
+      "sha256": "sha256:f5917d5f12998729879e7758ba280ae7b05e324abfbf5bc117e9c30cc74fc1e7",
       "bytes": 1145
     },
     {
