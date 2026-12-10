@@ -1,7 +1,7 @@
 {
   "schema": "kelft.public-export/1",
   "kind": "spec",
-  "sourceRevision": "f567c21684362db37e0aa0a68e71e7614502c45a",
+  "sourceRevision": "771cb60b0454610249fe472c60f4ffdfe79bee28",
   "sourceDirty": false,
   "sourceRepository": "https://github.com/kelftlang/kelft",
   "publication": "prepared-not-published",
@@ -42,6 +42,41 @@
       "bytes": 284
     },
     {
+      "path": "compiler-inputs/CONTRIBUTING.md",
+      "sha256": "sha256:24991113bb24cde7945e6442dabf2ffc30c23e9cbc4443be7423a23bfa4ebab2",
+      "bytes": 1667
+    },
+    {
+      "path": "compiler-inputs/docs/install.md",
+      "sha256": "sha256:f840405e00add72dcfd6bc022a1a21a39bf6bc71b50ddf9639193913c103b0d4",
+      "bytes": 2739
+    },
+    {
+      "path": "compiler-inputs/docs/licensing.md",
+      "sha256": "sha256:3f6b66c4b801e4b308d36d3613d2a4d5add932156f5097b6c8e907993d9ded2d",
+      "bytes": 2830
+    },
+    {
+      "path": "compiler-inputs/examples/hello.kelft",
+      "sha256": "sha256:9cdfe7cfcd390c33677263e64692c20e4e23f4f17f81c86b90c68f455a6da6e4",
+      "bytes": 48
+    },
+    {
+      "path": "compiler-inputs/host/native/resource-contracts.json",
+      "sha256": "sha256:e4517b96673630967b27bd98e07faacdecc90b27861fedee8abebd94d977cebf",
+      "bytes": 1328
+    },
+    {
+      "path": "compiler-inputs/release.json",
+      "sha256": "sha256:f5917d5f12998729879e7758ba280ae7b05e324abfbf5bc117e9c30cc74fc1e7",
+      "bytes": 1145
+    },
+    {
+      "path": "compiler-source.json",
+      "sha256": "sha256:76dad0afbf255333130a64a454b23780950f75a7b2ca0547f2313ae62131063f",
+      "bytes": 7231
+    },
+    {
       "path": "CONTRIBUTING.md",
       "sha256": "sha256:3d9a1f0483aa5624a02e7cea997904d5839fe4997a82b63589236e45b0e191a8",
       "bytes": 903
@@ -50,6 +85,16 @@
       "path": "DCO",
       "sha256": "sha256:80eec1f9b3de158f3a60aeefa8fd0289b05f9c482349cad230744827787d0cdf",
       "bytes": 1364
+    },
+    {
+      "path": "docs/licensing.md",
+      "sha256": "sha256:091727461d52887c53d37f751d004aeb536e20399043552b7ffbeeef9cf25434",
+      "bytes": 1320
+    },
+    {
+      "path": "docs/maintaining.md",
+      "sha256": "sha256:ba414081d4bb0b1db2b91096168f25b19bd899ab1b552831865876442e8ab17b",
+      "bytes": 6290
     },
     {
       "path": "LICENSE",
@@ -77,61 +122,6 @@
       "bytes": 917
     },
     {
-      "path": "README.md",
-      "sha256": "sha256:9f0597a4c0f3b292d46193ebae33bb037662b0da5e7f91fd227fb489bb0bdfca",
-      "bytes": 1869
-    },
-    {
-      "path": "TRADEMARKS.md",
-      "sha256": "sha256:f6ab4730fbd6a7fd3b195f2b8be103e92e5d5b72950d3d009c7a8034238b6cf7",
-      "bytes": 1295
-    },
-    {
-      "path": "compiler-inputs/CONTRIBUTING.md",
-      "sha256": "sha256:24991113bb24cde7945e6442dabf2ffc30c23e9cbc4443be7423a23bfa4ebab2",
-      "bytes": 1667
-    },
-    {
-      "path": "compiler-inputs/docs/install.md",
-      "sha256": "sha256:9f92db51a9da6cefeb8a2d3fc1d315000bca7051c7f6a1c5486bc67c4209e183",
-      "bytes": 2450
-    },
-    {
-      "path": "compiler-inputs/docs/licensing.md",
-      "sha256": "sha256:3f6b66c4b801e4b308d36d3613d2a4d5add932156f5097b6c8e907993d9ded2d",
-      "bytes": 2830
-    },
-    {
-      "path": "compiler-inputs/examples/hello.kelft",
-      "sha256": "sha256:9cdfe7cfcd390c33677263e64692c20e4e23f4f17f81c86b90c68f455a6da6e4",
-      "bytes": 48
-    },
-    {
-      "path": "compiler-inputs/host/native/resource-contracts.json",
-      "sha256": "sha256:e4517b96673630967b27bd98e07faacdecc90b27861fedee8abebd94d977cebf",
-      "bytes": 1328
-    },
-    {
-      "path": "compiler-inputs/release.json",
-      "sha256": "sha256:4ea1da80b164f0ee73ca01c5863557eafb69d86a6d5a3c62376db60a660c6346",
-      "bytes": 1145
-    },
-    {
-      "path": "compiler-source.json",
-      "sha256": "sha256:20d6218fe1f55fd8ce96583093fce4d57aa6cf097210ba69057a56cab874e7cd",
-      "bytes": 7231
-    },
-    {
-      "path": "docs/licensing.md",
-      "sha256": "sha256:091727461d52887c53d37f751d004aeb536e20399043552b7ffbeeef9cf25434",
-      "bytes": 1320
-    },
-    {
-      "path": "docs/maintaining.md",
-      "sha256": "sha256:ba414081d4bb0b1db2b91096168f25b19bd899ab1b552831865876442e8ab17b",
-      "bytes": 6290
-    },
-    {
       "path": "licensing.json",
       "sha256": "sha256:912e14114be580b685bdfd6ea909f09eeb703f0122b8720440001fa257d7ab3b",
       "bytes": 1627
@@ -148,13 +138,13 @@
     },
     {
       "path": "pages/getting-started.md",
-      "sha256": "sha256:f502346983d7b5e87b96963799a5316b2900f701474ce4b5378e1662037b78c3",
-      "bytes": 1774
+      "sha256": "sha256:6b6b5ee1848737d06593c8db502d9a9b71db2f91088be78ee94293855a2628bf",
+      "bytes": 2278
     },
     {
       "path": "pages/index.md",
-      "sha256": "sha256:14c647b749bbd122b36ed324ca70088f4415b080d41881c5929c32b7e56ef434",
-      "bytes": 5425
+      "sha256": "sha256:3d43b6d81bc06929ce37b4d310532f4694e5155231927a4043cbf7b792d41498",
+      "bytes": 5368
     },
     {
       "path": "pnpm-lock.yaml",
@@ -185,6 +175,11 @@
       "path": "publication.json",
       "sha256": "sha256:199c39d5e684ec726b8606976adf27c35910f5b1806012022847296bc47a9eb8",
       "bytes": 169
+    },
+    {
+      "path": "README.md",
+      "sha256": "sha256:9f0597a4c0f3b292d46193ebae33bb037662b0da5e7f91fd227fb489bb0bdfca",
+      "bytes": 1869
     },
     {
       "path": "scripts/build.mjs",
@@ -225,11 +220,6 @@
       "path": "scripts/upstream.test.mjs",
       "sha256": "sha256:2ba34aa886d19382bebc47ba36bf79b7212b24834beb7af46d1e7c562eeeff40",
       "bytes": 14200
-    },
-    {
-      "path": "spec/README.md",
-      "sha256": "sha256:b72663329565c2b796690f76706d20eef0357e0a90a2f2beb863c932e9893165",
-      "bytes": 2516
     },
     {
       "path": "spec/application-platform.md",
@@ -352,6 +342,11 @@
       "bytes": 664
     },
     {
+      "path": "spec/README.md",
+      "sha256": "sha256:b72663329565c2b796690f76706d20eef0357e0a90a2f2beb863c932e9893165",
+      "bytes": 2516
+    },
+    {
       "path": "spec/runtime.md",
       "sha256": "sha256:77b44145e5a6251cdd6fc6433d9d6bc73c94138f22cf5442836487bf8b9e3eac",
       "bytes": 3235
@@ -370,6 +365,11 @@
       "path": "syntaxes/kelft.tmLanguage.json",
       "sha256": "sha256:0f2edd753b5634d0fec841ba51456c7cf86bb0220003e5280cd941c3515e5946",
       "bytes": 5506
+    },
+    {
+      "path": "TRADEMARKS.md",
+      "sha256": "sha256:f6ab4730fbd6a7fd3b195f2b8be103e92e5d5b72950d3d009c7a8034238b6cf7",
+      "bytes": 1295
     },
     {
       "path": "tsconfig.json",
@@ -410,11 +410,6 @@
       "path": "versions/0.2.0/compiler-source.json",
       "sha256": "sha256:20d6218fe1f55fd8ce96583093fce4d57aa6cf097210ba69057a56cab874e7cd",
       "bytes": 7231
-    },
-    {
-      "path": "versions/0.2.0/spec/README.md",
-      "sha256": "sha256:b72663329565c2b796690f76706d20eef0357e0a90a2f2beb863c932e9893165",
-      "bytes": 2516
     },
     {
       "path": "versions/0.2.0/spec/application-platform.md",
@@ -535,6 +530,11 @@
       "path": "versions/0.2.0/spec/publication-notes.md",
       "sha256": "sha256:7306ddc34f55fa003759309299323eadb49499edc80885578d7a066bbd22cb66",
       "bytes": 664
+    },
+    {
+      "path": "versions/0.2.0/spec/README.md",
+      "sha256": "sha256:b72663329565c2b796690f76706d20eef0357e0a90a2f2beb863c932e9893165",
+      "bytes": 2516
     },
     {
       "path": "versions/0.2.0/spec/runtime.md",
